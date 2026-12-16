@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mt. Everest South Col Expedition (8,848.86m) | Insight Nepal Travels, Treks and Expedition</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg" />
+  <link rel="shortcut icon" href="../assets/images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body data-page="tour-detail" data-trip-id="everest-expedition">
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="20" cy="20" r="18.5" stroke="currentColor" stroke-width="1.4" opacity="0.35" />
+            <path d="M6 27.5L15.5 13L21.5 21.5L26.5 15.5L34 27.5H6Z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+            <circle cx="28.5" cy="10.5" r="2.2" fill="var(--accent)" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-main" data-i18n="brandMain">Insight Nepal</span>
+          <span class="brand-sub" data-i18n="brandSub">Travels, Treks &amp; Expedition</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+        <a href="../index.html" data-i18n="navHome">Home</a>
+        <a href="himalayan-expeditions.html" class="active" data-i18n="navHimalayan">Himalayan Ranges</a>
+        <a href="inside-kathmandu.html" data-i18n="navInsideKtm">Inside Kathmandu</a>
+        <a href="outside-kathmandu.html" data-i18n="navOutsideKtm">Outside Kathmandu</a>
+        <a href="culinary.html" data-i18n="navCulinary">Culinary</a>
+        <a href="activities.html" data-i18n="navActivities">Activities</a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="control-group lang-switcher" role="group" aria-label="Language selector">
+          <button type="button" class="pill-btn active" data-lang="en">EN</button>
+          <button type="button" class="pill-btn" data-lang="ja">日本語</button>
+          <button type="button" class="pill-btn" data-lang="ne">नेपाली</button>
+        </div>
+
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle dark and light mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg>
+        </button>
+
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="page-hero-bg" style="background-image: url('../assets/images/everest-expedition.jpg');"></div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="../index.html" data-i18n="breadcrumbHome">Home</a>
+        <span>/</span>
+        <a id="bcCategory" href="../index.html">Collection</a>
+        <span>/</span>
+        <span id="bcTourTitle">Mt. Everest South Col Expedition (8,848.86m)</span>
+      </nav>
+      <div class="hero-badge" id="tourRangeBadge">Insight Nepal Journey</div>
+      <h1 class="hero-title" id="tourPageTitle">Mt. Everest South Col Expedition (8,848.86m)</h1>
+      <p class="hero-subtitle" id="tourPageSubtitle"></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="tour-stats-grid">
+        <div class="tour-stat-box">
+          <span data-i18n="cardTime">Duration</span>
+          <strong id="tourDurationVal"></strong>
+        </div>
+        <div class="tour-stat-box">
+          <span data-i18n="cardBestTime">Best Season</span>
+          <strong id="tourSeasonVal"></strong>
+        </div>
+        <div class="tour-stat-box">
+          <span data-i18n="cardAltitude">Elevation</span>
+          <strong id="tourElevVal"></strong>
+        </div>
+        <div class="tour-stat-box">
+          <span>Grade</span>
+          <strong id="tourDiffVal"></strong>
+        </div>
+      </div>
+
+      <div class="tour-layout">
+        <div>
+          <article class="tour-card-panel">
+            <h2 data-i18n="tourIntroHeading">Tour Introduction &amp; Story</h2>
+            <p class="tour-intro-prose" id="tourIntroText"></p>
+
+            <h3 data-i18n="tourHighlightsHeading">Signature Highlights</h3>
+            <ul class="highlights-chips" id="tourHighlightsList"></ul>
+          </article>
+
+                    <div class="tour-pairings-grid">
+            <article class="tour-card-panel" style="margin-bottom: 0;">
+              <h2 data-i18n="tourCulinaryHeading">Local Foods &amp; Culinary Specialties</h2>
+              <ul class="culinary-list" id="tourCulinaryList"></ul>
+            </article>
+
+            <article class="tour-card-panel" style="margin-bottom: 0;">
+              <h2 data-i18n="tourActivitiesHeading">Activities To Do Together</h2>
+              <ul class="inclusions-list" id="tourActivitiesList"></ul>
+            </article>
+          </div>
+
+          <article class="tour-card-panel">
+            <h2 data-i18n="tourItineraryHeading">Day-by-Day Route &amp; Time</h2>
+            <ol class="itinerary-timeline" id="tourItineraryList"></ol>
+          </article>
+
+          <article class="tour-card-panel">
+            <h2 data-i18n="tourInclusionsHeading">What You Should Arrange</h2>
+            <ul class="inclusions-list" id="tourInclusionsList"></ul>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand">
+          <span class="brand-emblem" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="20" cy="20" r="18.5" stroke="currentColor" stroke-width="1.4" opacity="0.35" />
+              <path d="M6 27.5L15.5 13L21.5 21.5L26.5 15.5L34 27.5H6Z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+              <circle cx="28.5" cy="10.5" r="2.2" fill="var(--accent)" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-main" data-i18n="brandMain">Insight Nepal</span>
+            <span class="brand-sub" data-i18n="brandSub">Travels, Treks &amp; Expedition</span>
+          </span>
+        </div>
+        <p class="footer-tagline" data-i18n="footerTagline">Insight Nepal Travels, Treks and Expedition — A student class project showcasing the mountains, culture, cuisine, and adventures of Nepal.</p>
+      </div>
+
+      <div>
+        <h4 data-i18n="footerQuickLinks">Tour Collections</h4>
+        <ul class="footer-links">
+          <li><a href="himalayan-expeditions.html" data-i18n="navHimalayan">Himalayan Ranges</a></li>
+          <li><a href="inside-kathmandu.html" data-i18n="navInsideKtm">Inside Kathmandu</a></li>
+          <li><a href="outside-kathmandu.html" data-i18n="navOutsideKtm">Outside Kathmandu</a></li>
+          <li><a href="culinary.html" data-i18n="navCulinary">Culinary</a></li>
+          <li><a href="activities.html" data-i18n="navActivities">Activities</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 data-i18n="footerRegions">Popular Journeys</h4>
+        <ul class="footer-links">
+          <li><a href="tour-everest-expedition.html">Mt. Everest (8,848.86m)</a></li>
+          <li><a href="tour-kathmandu-heritage.html">Kathmandu &amp; Swoyambhunath</a></li>
+          <li><a href="tour-pokhara-sarangkot.html">Pokhara &amp; Sarangkot</a></li>
+          <li><a href="tour-chitwan-safari.html">Chitwan Royal Safari</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p data-i18n="footerRights">© 2026 Insight Nepal Travels, Treks and Expedition — Class Project Representing Nepal.</p>
+    </div>
+  </footer>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

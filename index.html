@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Insight Nepal Travels, Treks and Expedition — Himalayan Expeditions &amp; Valley Tours</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <link rel="shortcut icon" href="assets/images/favicon.svg" />
+  <meta name="description" content="Insight Nepal Travels, Treks and Expedition — Separate curated collections for Himalayan Range Expeditions, Inside Kathmandu Valley Tours, and Outside Kathmandu Valley Tours." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="home">
+  <!-- ======================== HEADER ======================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Insight Nepal Travels, Treks and Expedition">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="20" cy="20" r="18.5" stroke="currentColor" stroke-width="1.4" opacity="0.35" />
+            <path d="M6 27.5L15.5 13L21.5 21.5L26.5 15.5L34 27.5H6Z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M12.5 17.5L15.5 13L18.5 17.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="28.5" cy="10.5" r="2.2" fill="var(--accent)" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-main" data-i18n="brandMain">Insight Nepal</span>
+          <span class="brand-sub" data-i18n="brandSub">Travels, Treks &amp; Expedition</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+        <a href="index.html" class="active" data-i18n="navHome">Home</a>
+        <a href="pages/himalayan-expeditions.html" data-i18n="navHimalayan">Himalayan Ranges</a>
+        <a href="pages/inside-kathmandu.html" data-i18n="navInsideKtm">Inside Kathmandu</a>
+        <a href="pages/outside-kathmandu.html" data-i18n="navOutsideKtm">Outside Kathmandu</a>
+        <a href="pages/culinary.html" data-i18n="navCulinary">Culinary</a>
+        <a href="pages/activities.html" data-i18n="navActivities">Activities</a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="control-group lang-switcher" role="group" aria-label="Language selector">
+          <button type="button" class="pill-btn active" data-lang="en">EN</button>
+          <button type="button" class="pill-btn" data-lang="ja">日本語</button>
+          <button type="button" class="pill-btn" data-lang="ne">नेपाली</button>
+        </div>
+
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle dark and light mode" title="Toggle Dark / Light Mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ======================== HERO ======================== -->
+  <section class="hero">
+    <div class="hero-slides" aria-hidden="true">
+      <div class="hero-slide active" style="background-image: url('assets/images/himalaya-nebuti-1.jpg');"></div>
+      <div class="hero-slide" style="background-image: url('assets/images/ktm-aalok.jpg');"></div>
+      <div class="hero-slide" style="background-image: url('assets/images/out-pokhara-3.jpg');"></div>
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content">
+      <div class="hero-badge" data-i18n="heroEyebrow">Insight Nepal Travels, Treks and Expedition • Kathmandu</div>
+      <h1 class="hero-title" data-i18n="heroTitle">Curated Journeys Across Every Horizon of Nepal</h1>
+      <p class="hero-subtitle" data-i18n="heroSubtitle">Explore Himalayan range expeditions, timeless heritage walks inside Kathmandu Valley, and wilderness journeys beyond the valley—introduced clearly with routes, seasons, and tailored itineraries.</p>
+      <div class="hero-actions">
+        <a href="pages/himalayan-expeditions.html" class="btn btn-primary" data-i18n="heroCtaHimalayan">Himalayan Expeditions</a>
+        <a href="pages/inside-kathmandu.html" class="btn btn-ghost" data-i18n="heroCtaKtm">Inside Kathmandu Tours</a>
+        <a href="pages/outside-kathmandu.html" class="btn btn-ghost" data-i18n="heroCtaOutside">Outside Kathmandu Tours</a>
+      </div>
+
+      <div class="hero-slide-dots" role="tablist" aria-label="Hero showcase slides">
+        <button type="button" class="hero-dot active" data-slide="0" aria-label="Slide 1"></button>
+        <button type="button" class="hero-dot" data-slide="1" aria-label="Slide 2"></button>
+        <button type="button" class="hero-dot" data-slide="2" aria-label="Slide 3"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== STATS RIBBON ======================== -->
+  <section class="stats-ribbon">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <strong data-i18n="statYears">33 Routes</strong>
+          <span data-i18n="statYearsLabel">Treks, Heritage &amp; Safaris</span>
+        </div>
+        <div class="stat-item">
+          <strong data-i18n="statPages">8 of 14 Peaks</strong>
+          <span data-i18n="statPagesLabel">World's 8,000m Giants in Nepal</span>
+        </div>
+        <div class="stat-item">
+          <strong data-i18n="statGuides">Foods &amp; Sports</strong>
+          <span data-i18n="statGuidesLabel">Nepali Cuisine &amp; Adventures</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== 3 SEPARATE JOURNEY COLLECTIONS ======================== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="portalsTag">Explore by Journey Collection</span>
+        <h2 class="section-title" data-i18n="portalsTitle">Choose Your Nepal Experience</h2>
+        <p class="section-desc" data-i18n="portalsDesc">Each collection lives on its own dedicated page with full tour introductions, seasonal windows, and individual route pages—tailored before quoting.</p>
+      </div>
+
+      <div class="portals-grid">
+        <a href="pages/himalayan-expeditions.html" class="portal-card">
+          <img src="assets/images/himalaya-nebuti-2.jpg" alt="Himalayan Ranges Expeditions" loading="lazy" />
+          <div class="portal-scrim"></div>
+          <div class="portal-content">
+            <h3 data-i18n="portalHimTitle">Himalayan Ranges Expeditions</h3>
+            <p data-i18n="portalHimDesc">8,000m summits, technical 6,000m climbs, and classic high-pass treks across Khumbu, Annapurna, Manaslu, and Langtang.</p>
+            <span class="portal-cta" data-i18n="portalHimCta">Explore Himalayan Ranges →</span>
+          </div>
+        </a>
+
+        <a href="pages/inside-kathmandu.html" class="portal-card">
+          <img src="assets/images/ktm-1.jpg" alt="Inside Kathmandu Valley Tours" loading="lazy" />
+          <div class="portal-scrim"></div>
+          <div class="portal-content">
+            <h3 data-i18n="portalInTitle">Inside Kathmandu Valley</h3>
+            <p data-i18n="portalInDesc">UNESCO Durbar Squares, living Newari courtyards, ancient stupas, and sunrise viewpoints along the valley rim.</p>
+            <span class="portal-cta" data-i18n="portalInCta">Explore Inside Kathmandu →</span>
+          </div>
+        </a>
+
+        <a href="pages/outside-kathmandu.html" class="portal-card">
+          <img src="assets/images/out-pokhara-2.jpg" alt="Outside Kathmandu Valley Tours" loading="lazy" />
+          <div class="portal-scrim"></div>
+          <div class="portal-content">
+            <h3 data-i18n="portalOutTitle">Outside Kathmandu Valley</h3>
+            <p data-i18n="portalOutDesc">Pokhara lakes, Chitwan jungle safaris, forbidden Upper Mustang canyons, Trishuli rapids, and remote Rara Lake.</p>
+            <span class="portal-cta" data-i18n="portalOutCta">Explore Outside Kathmandu →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== FEATURED TOUR INTRODUCTIONS ======================== -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="featuredTag">Tour Introductions</span>
+        <h2 class="section-title" data-i18n="featuredTitle">Signature Journeys Across Nepal</h2>
+        <p class="section-desc" data-i18n="featuredDesc">Read the full story, duration, and best travel season of each journey first—quotes are customized to your group size, comfort style, and dates.</p>
+      </div>
+
+      <div class="trips-grid" id="featuredToursGrid"></div>
+    </div>
+  </section>
+
+  <!-- ======================== CULINARY HERITAGE ======================== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="culHomeTag">Nepali Culinary Heritage</span>
+        <h2 class="section-title" data-i18n="culHomeTitle">Traditional Foods &amp; Kitchen Tastings</h2>
+        <p class="section-desc" data-i18n="culHomeDesc">Savor authentic Newari feasts, Bhaktapur Juju Dhau, handmade momos, Thakali platters, and warming Sherpa stews across Nepal.</p>
+      </div>
+
+      <div class="culinary-grid" id="homeCulinaryGrid"></div>
+
+      <div class="section-cta-row">
+        <a href="pages/culinary.html" class="btn btn-outline" data-i18n="culHomeCtaAll">Explore All Culinary Foods →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== ADVENTURE & OUTDOOR ACTIVITIES ======================== -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="actHomeTag">Outdoor Adventures</span>
+        <h2 class="section-title" data-i18n="actHomeTitle">Thrilling Activities Across Nepal</h2>
+        <p class="section-desc" data-i18n="actHomeDesc">Go beyond sightseeing—4x4 jungle jeep safaris in Chitwan, bungee jumping, Himalayan mountain biking, white-water rafting, and paragliding.</p>
+      </div>
+
+      <div class="trips-grid" id="homeActivitiesGrid"></div>
+
+      <div class="section-cta-row">
+        <a href="pages/activities.html" class="btn btn-primary" data-i18n="actHomeCtaAll">Explore All Adventure Activities →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== ABOUT & STANDARDS ======================== -->
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <div class="about-visual">
+        <div class="about-image-frame">
+          <img src="assets/images/about.jpg" alt="Insight Nepal mountaineering and cultural team" loading="lazy" />
+        </div>
+        <div class="about-floating-badge">
+          <span class="badge-dot"></span>
+          <span data-i18n="aboutBadge">Class Project • Representing Nepal</span>
+        </div>
+      </div>
+
+      <div class="about-content">
+        <span class="section-tag" data-i18n="aboutTag">About This Class Project</span>
+        <h2 class="section-title" data-i18n="aboutTitle">Why I Created Insight Nepal</h2>
+        <p class="about-lead" data-i18n="aboutDesc">I built Insight Nepal Travels, Treks and Expedition as my class project to represent my country, Nepal—sharing its Himalayan mountain ranges, timeless Kathmandu Valley heritage, vibrant culture, local cuisine, and outdoor adventures with the world.</p>
+
+        <div class="pillars-list">
+          <article class="pillar-item">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 20h18L14 7l-4 7-3-4-4 10z"/></svg>
+            </div>
+            <div>
+              <h3 data-i18n="pillar1Title">Representing Nepal's Geography</h3>
+              <p data-i18n="pillar1Desc">Bringing together high Himalayan expeditions, serene glacial lakes, medieval Kathmandu courtyards, and Chitwan's subtropical wildlife in one structured guide.</p>
+            </div>
+          </article>
+
+          <article class="pillar-item">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-4.35-7-10a4 4 0 0 1 7-2.65A4 4 0 0 1 19 11c0 5.65-7 10-7 10z"/></svg>
+            </div>
+            <div>
+              <h3 data-i18n="pillar2Title">Celebrating Food, Culture &amp; Experiences</h3>
+              <p data-i18n="pillar2Desc">Highlighting traditional Newari feasts, Thakali meals, woodcraft, and thrilling outdoor activities like jungle jeep safaris, rafting, bungee jumping, and cycling.</p>
+            </div>
+          </article>
+
+          <article class="pillar-item">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+            </div>
+            <div>
+              <h3 data-i18n="pillar3Title">Built for Every Visitor (EN · 日本語 · नेपाली)</h3>
+              <p data-i18n="pillar3Desc">Designed with English, Japanese, and Nepali language switching plus Light and Dark themes so classmates, instructors, and global visitors can explore Nepal comfortably.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand">
+          <span class="brand-emblem" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="20" cy="20" r="18.5" stroke="currentColor" stroke-width="1.4" opacity="0.35" />
+              <path d="M6 27.5L15.5 13L21.5 21.5L26.5 15.5L34 27.5H6Z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+              <circle cx="28.5" cy="10.5" r="2.2" fill="var(--accent)" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-main" data-i18n="brandMain">Insight Nepal</span>
+            <span class="brand-sub" data-i18n="brandSub">Travels, Treks &amp; Expedition</span>
+          </span>
+        </div>
+        <p class="footer-tagline" data-i18n="footerTagline">Insight Nepal Travels, Treks and Expedition — A student class project showcasing the mountains, culture, cuisine, and adventures of Nepal.</p>
+      </div>
+
+      <div>
+        <h4 data-i18n="footerQuickLinks">Tour Collections</h4>
+        <ul class="footer-links">
+          <li><a href="pages/himalayan-expeditions.html" data-i18n="navHimalayan">Himalayan Ranges</a></li>
+          <li><a href="pages/inside-kathmandu.html" data-i18n="navInsideKtm">Inside Kathmandu</a></li>
+          <li><a href="pages/outside-kathmandu.html" data-i18n="navOutsideKtm">Outside Kathmandu</a></li>
+          <li><a href="pages/culinary.html" data-i18n="navCulinary">Culinary</a></li>
+          <li><a href="pages/activities.html" data-i18n="navActivities">Activities</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 data-i18n="footerRegions">Popular Journeys</h4>
+        <ul class="footer-links">
+          <li><a href="pages/tour-everest-expedition.html">Mt. Everest (8,848.86m)</a></li>
+          <li><a href="pages/tour-kathmandu-heritage.html">Kathmandu &amp; Swoyambhunath</a></li>
+          <li><a href="pages/tour-pokhara-sarangkot.html">Pokhara &amp; Sarangkot</a></li>
+          <li><a href="pages/tour-chitwan-safari.html">Chitwan Royal Safari</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p data-i18n="footerRights">© 2026 Insight Nepal Travels, Treks and Expedition — Class Project Representing Nepal.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
